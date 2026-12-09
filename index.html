@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northgate Compute Systems LLC</title>
+<meta name="description" content="Northgate Compute Systems LLC builds and publishes consumer software. Publisher of Undelulu for iPhone.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Archivo";src:url("assets/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--paper:#EDF0F2;--card:#F8FAFB;--ink:#0F1B2C;--slate:#465565;--line:#C6CFD7;--gate:#1B4A78;--brass:#A8853A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;font-stretch:100%}
+a{color:var(--gate);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--gate);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:650;font-stretch:112%}
+.brand svg{width:34px;height:34px;flex:none}
+.top nav{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:15.5px}
+.top nav a{color:var(--slate);text-decoration:none}
+.top nav a:hover,.top nav a[aria-current=page]{color:var(--ink);text-decoration:underline}
+.plate{padding:72px 0 56px}
+h1{font-size:clamp(2.3rem,6.2vw,4.3rem);line-height:.98;margin:0;font-weight:800;font-stretch:125%;letter-spacing:-.012em}
+h1 span{display:block}
+.rule{width:84px;height:4px;background:var(--brass);margin:34px 0 26px}
+.lede{font-size:1.3rem;line-height:1.45;max-width:34em;margin:0;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border-top:1px solid var(--line)}
+.facts div{padding:22px 28px 24px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){border-right:1px solid var(--line)}
+.facts div:nth-child(even){padding-left:28px}
+.facts dt{font-size:14.5px;color:var(--slate);margin:0 0 4px}
+.facts dd{margin:0;font-weight:560}
+section{padding:56px 0}
+h2{font-size:1.65rem;line-height:1.15;font-weight:750;font-stretch:116%;margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:start}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.links li{border-bottom:1px solid var(--line)}
+.links a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;text-decoration:none;color:var(--ink);font-weight:560}
+.links a span{white-space:nowrap}.links a small{color:var(--slate);font-weight:400;font-size:15px;text-align:right}
+.links a:hover{color:var(--gate)}
+p{margin:0 0 1em;max-width:68ch}
+.muted{color:var(--slate)}
+.doc{padding:44px 0 72px}
+.doc h1{font-size:clamp(2rem,5vw,3.2rem);font-stretch:120%}
+.doc .rule{margin:26px 0 22px}
+.doc h2{font-size:1.28rem;margin:2.1em 0 .5em;font-stretch:112%}
+.doc ul{margin:0 0 1em;padding-left:1.15em;max-width:68ch}
+.doc li{margin:.3em 0}
+.doc .meta{color:var(--slate);font-size:15.5px;margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);padding:22px 24px;margin:22px 0;max-width:68ch}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+table{border-collapse:collapse;margin:0 0 1em;max-width:68ch;width:100%;font-size:16px}
+th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:650;color:var(--slate);font-size:14.5px}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--slate);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--slate)}
+@media (max-width:720px){
+  body{font-size:16.5px}.wrap{padding:0 20px}.plate{padding:44px 0 40px}
+  .facts{grid-template-columns:1fr}.facts div,.facts div:nth-child(even),.facts div:nth-child(odd){padding:18px 0;border-right:0}
+  .two{grid-template-columns:1fr;gap:28px}section{padding:40px 0}
+  .links a{flex-direction:column;gap:2px}.links a small{text-align:left}
+}
+@media (prefers-reduced-motion:no-preference){a{transition:color .12s}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#0F1B2C"/><path d="M10 25V9h3.2l7.6 10.4V9H24v16h-3.2L13.2 14.6V25z" fill="#EDF0F2"/><rect x="10" y="27" width="14" height="1.8" fill="#A8853A"/></svg><span>Northgate Compute Systems</span></a>
+  <nav aria-label="Site"><a href="index.html" aria-current="page">Company</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="pledge.html">Our pledge</a></nav>
+</header>
+<main class="wrap">
+
+<section class="plate">
+  <h1><span>Northgate</span><span>Compute Systems LLC</span></h1>
+  <div class="rule"></div>
+  <p class="lede">We build and publish consumer software. Our first app is Undelulu, for iPhone.</p>
+</section>
+<dl class="facts">
+  <div><dt>Company</dt><dd>Northgate Compute Systems LLC, a Delaware limited liability company</dd></div>
+  <div><dt>Registered address</dt><dd>8 The Green, Ste B, Dover, DE 19901, United States</dd></div>
+  <div><dt>Contact</dt><dd><a href="mailto:contact@northgatecompute.com">contact@northgatecompute.com</a></dd></div>
+  <div><dt>Apps</dt><dd>Undelulu, for iPhone</dd></div>
+</dl>
+<section class="two">
+  <div>
+    <h2>Undelulu</h2>
+    <p>Undelulu is an iPhone app for adults, 18 and over. A woman brings the texts a man sent her, and Agent Aj, a black cat with a badge, reads them and tells her what they mean. The app judges his behavior on the page. It keeps no files on real people and runs no background checks.</p>
+    <p>Her screenshots stay on her iPhone. There is no account, no login and no name.</p>
+    <p class="muted">Undelulu is on its way to the App Store.</p>
+  </div>
+  <ul class="links">
+    <li><a href="support.html"><span>Support</span> <small>Help, refunds, reports, appeals</small></a></li>
+    <li><a href="privacy.html"><span>Privacy policy</span> <small>What leaves her iPhone and what never does</small></a></li>
+    <li><a href="terms.html"><span>Terms of use</span> <small>The rules of the app and the Courtroom</small></a></li>
+    <li><a href="pledge.html"><span>Our pledge</span> <small>What Undelulu gives on the 1st of every month</small></a></li>
+  </ul>
+</section>
+<section>
+  <h2>Contact</h2>
+  <p>Write to <a href="mailto:contact@northgatecompute.com">contact@northgatecompute.com</a>. For anything about Undelulu, the <a href="support.html">support page</a> says what to include so we can help on the first reply.</p>
+  <p class="muted">Post: Northgate Compute Systems LLC, 8 The Green, Ste B, Dover, DE 19901, United States.</p>
+</section>
+
+</main>
+<footer><div class="wrap"><span>© 2026 Northgate Compute Systems LLC. 8 The Green, Ste B, Dover, DE 19901, United States.</span><span><a href="mailto:contact@northgatecompute.com">contact@northgatecompute.com</a></span></div></footer>
+</body>
+</html>
